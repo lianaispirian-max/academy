@@ -93,18 +93,8 @@ z = "awesome"
 print(x + y + z)
 #######
 
-x = "555"
-def myfunc():
-  print("Python is " + x)
 
-myfunc()
-######### 
 
-x="5555"
-def function ():
-  print ("python")
-
-myfunc()
 
 
 
